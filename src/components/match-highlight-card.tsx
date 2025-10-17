@@ -7,7 +7,7 @@ import { Card, CardContent, CardDescription, CardHeader } from '@/components/ui/
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Loader2, Clock, ExternalLink } from 'lucide-react';
-import type { Match } from '@/lib/football-api';
+import type { Match } from '@/lib/match-types';
 import { useFirebase } from '@/firebase';
 import { doc, getDoc } from 'firebase/firestore';
 

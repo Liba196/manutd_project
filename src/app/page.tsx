@@ -6,7 +6,7 @@ import { MatchHighlightCard } from '@/components/match-highlight-card';
 import { useFirebase, useMemoFirebase, useCollection } from '@/firebase';
 import { collection, query, orderBy, limit } from 'firebase/firestore';
 import { Button } from '@/components/ui/button';
-import type { Match } from '@/lib/football-api';
+import type { Match } from '@/lib/match-types';
 import type { NewsArticle } from '@/lib/mock-data';
 import {
   Card,

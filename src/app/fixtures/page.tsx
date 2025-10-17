@@ -7,7 +7,7 @@ import { Badge } from '@/components/ui/badge';
 import { Loader2, AlertCircle } from 'lucide-react';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import Image from 'next/image';
-import type { Match } from '@/lib/football-api';
+import type { Match } from '@/lib/match-types';
 
 export default function FixturesPage() {
   const [fixtures, setFixtures] = useState<Match[]>([]);
