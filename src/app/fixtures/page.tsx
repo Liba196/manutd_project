@@ -107,8 +107,7 @@ export default function FixturesPage() {
       <Alert className="mb-6 bg-green-50 border-green-200">
         <AlertCircle className="h-4 w-4 text-green-600" />
         <AlertDescription className="text-green-900">
-          ⚽ <strong>Live Data:</strong> Current 2024-25 season matches from football-data.org. 
-          Real-time fixtures, results, and team information!
+          ⚽ <strong>Match Data:</strong> Fixtures and results for the 2024-25 season.
         </AlertDescription>
       </Alert>
       
